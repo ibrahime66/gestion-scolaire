@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+
+
+class Enseignant extends Model
+{
+    
+public function cours()
+{
+    return $this->hasMany(Cours::class);
+}
+    //
+}
+
